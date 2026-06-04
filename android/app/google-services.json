@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1093248270904",
+    "project_id": "stock-flutter-15d58",
+    "storage_bucket": "stock-flutter-15d58.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1093248270904:android:fca1b1db7f1513152e5ccd",
+        "android_client_info": {
+          "package_name": "esisa.ac.ma.stock_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnohNsTILhKkU83SxzSH1NNou1Kk6iebk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
